@@ -54,6 +54,7 @@
 | [embedded-ai-policy-desk](https://github.com/gishi-dev/embedded-ai-policy-desk) | 架空の会社の業務ツール6件に組み込まれたAI機能ごとに、設定・AIに渡る範囲・処理事業者・通知先・止め方の未確認を欄ごとに出すデモ。人が止める・確かめる・条件付きで使うを根拠・担当・期限付きで記録し、処理先の変更の知らせで以前の判断を見直して点検票を書き出します。実サービスの設定や処理データの扱いを確かめた結果ではありません。 |
 | [website-tag-inventory-review](https://github.com/gishi-dev/website-tag-inventory-review) | 架空のWebサイトのページ一覧とタグ台帳から、契約終了後・入力ページ上・入力内容がURLに入るページに載るタグと担当の空欄を欄ごとに出すデモ。人が外す・残す・確かめるを根拠・担当・期限付きで記録し、撤去の報告の後に掲載ページで外れたことを確かめた日を残して点検票を書き出します。実際のサイトのタグの動作や通信を確かめた結果ではありません。 |
 | [password-reset-response-desk](https://github.com/gishi-dev/password-reset-response-desk) | 架空の会社の漏えい通知とアカウント台帳から、今日パスワードを変える行・制作会社に聞く行・社内で確かめる行を根拠の欄つきで出すデモ。人が担当・作業順・期限を記録し、模擬再設定の後に古い設定を見ている連携先を照合して、残件つきの対応表を書き出します。実際の再設定やログイン、連携の動作を確かめた結果ではありません。 |
+| [sender-domain-authentication-review](https://github.com/gishi-dev/sender-domain-authentication-review) | 架空の会社の送信経路5種類の台帳・DNSの記録・認証結果から、DMARCを通らない経路・台帳にない送信元・集計レポートの担当の欠けを欄ごとに出すデモ。人が照会の担当・期限・根拠を記録し、事業者の回答と修正後の認証結果で再確認して、方針の移行を検討する条件がそろったかを残し、点検表を書き出します。実際のDNSの照会やメールの送受信を確かめた結果ではありません。 |
 | [ai-dev-workflow](https://github.com/gishi-dev/ai-dev-workflow) | Claude Code・Codex で開発を回す進め方と、AIに渡すルールファイルの見本。IssueからAIが実装し、自己レビューと人の承認を経てマージするまでの仕組みをまとめています。 |
 
 | サポートAIチャット | 問い合わせメールの仕分け |
